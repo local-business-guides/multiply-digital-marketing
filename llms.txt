@@ -27,6 +27,9 @@
 - [Branding and Fleet Design for Home Service Companies](https://local-business-guides.github.io/multiply-digital-marketing/branding-and-fleet-design/): Branding and fleet design help home service companies present a recognizable, clear image. Discuss your next design project with Multiply Digital Marketing.
 - [AI Call Intake for Home Service Businesses](https://local-business-guides.github.io/multiply-digital-marketing/ai-call-intake/): AI call intake can help home service teams organize first-call details and follow-up. See what fits your workflow, then talk with Multiply Digital Marketing.
 
+## Newsroom
+- [HVAC Businesses Can Review New Marketing Resources From Multiply Digital Marketing](https://local-business-guides.github.io/multiply-digital-marketing/news/2026-12-10-hvac-businesses-can-review-new-marketing-resources/): Multiply Digital Marketing has released an HVAC marketing guide, a YouTube video, a podcast episode and a website article for HVAC businesses. (2026-12-10)
+
 ## Pages
 - [HVAC Marketing](https://local-business-guides.github.io/multiply-digital-marketing/): Reach more homeowners with marketing that helps your HVAC business get found and makes it easier for customers to contact you. Call 4722484742.
 - [About Multiply Digital Marketing](https://local-business-guides.github.io/multiply-digital-marketing/about/): About Multiply Digital Marketing.
@@ -34,3 +37,4 @@
 
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/multiply-digital-marketing/sitemap.xml)
+- [News RSS feed](https://local-business-guides.github.io/multiply-digital-marketing/news/rss.xml)
