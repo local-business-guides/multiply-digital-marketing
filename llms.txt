@@ -17,7 +17,6 @@
 - ai call intake
 
 ## Guides
-- [HVAC marketing for companies that want clearer growth](https://local-business-guides.github.io/multiply-digital-marketing/hvac-marketing/): HVAC marketing to help your company reach more searchers and organize incoming calls. Explore options with Multiply Digital Marketing and call today.
 - [Home services marketing built around your business](https://local-business-guides.github.io/multiply-digital-marketing/home-services-marketing/): Home services marketing to make your services easier to find and understand. Discuss a clear plan with Multiply Digital Marketing, then call today.
 - [Home services marketing agency support](https://local-business-guides.github.io/multiply-digital-marketing/home-services-marketing-agency/): Home services marketing agency support for clearer websites, stronger search visibility and better calls. Talk with Multiply Digital Marketing today.
 - [Choosing a home service marketing agency](https://local-business-guides.github.io/multiply-digital-marketing/home-service-marketing-agency/): Home service marketing agency help for useful websites, focused ads and smarter call intake. Contact Multiply Digital Marketing to discuss your goals.
@@ -26,8 +25,10 @@
 - [Website Design for Home Service Companies](https://local-business-guides.github.io/multiply-digital-marketing/website-design/): Website design for home service companies that helps customers understand your services and take the next step. Talk with Multiply Digital Marketing today.
 - [Branding and Fleet Design for Home Service Companies](https://local-business-guides.github.io/multiply-digital-marketing/branding-and-fleet-design/): Branding and fleet design help home service companies present a recognizable, clear image. Discuss your next design project with Multiply Digital Marketing.
 - [AI Call Intake for Home Service Businesses](https://local-business-guides.github.io/multiply-digital-marketing/ai-call-intake/): AI call intake can help home service teams organize first-call details and follow-up. See what fits your workflow, then talk with Multiply Digital Marketing.
+- [HVAC marketing for companies that want clearer growth](https://local-business-guides.github.io/multiply-digital-marketing/hvac-marketing/): HVAC marketing to help your company reach more searchers and organize incoming calls. Explore options with Multiply Digital Marketing and call today.
 
 ## Newsroom
+- [Home Service Businesses Get a New Guide and More Ways to Learn About Marketing](https://local-business-guides.github.io/multiply-digital-marketing/news/2026-12-13-home-service-businesses-get-a-new-guide-and-more/): Multiply Digital Marketing has published a home services marketing guide, plus a YouTube video, podcast episode, SoundCloud audio version and website article. (2026-12-13)
 - [HVAC Businesses Can Review New Marketing Resources From Multiply Digital Marketing](https://local-business-guides.github.io/multiply-digital-marketing/news/2026-12-10-hvac-businesses-can-review-new-marketing-resources/): Multiply Digital Marketing has released an HVAC marketing guide, a YouTube video, a podcast episode and a website article for HVAC businesses. (2026-12-10)
 
 ## Pages
